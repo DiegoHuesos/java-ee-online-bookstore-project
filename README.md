@@ -1,6 +1,6 @@
 # E-Commerce Final Project
 
-A Java EE coursework project that models an online bookstore. A SOAP order endpoint coordinates three services for warehouse inventory, payments and invoices, and shipping. The three services persist their data in a shared Apache Derby database. See the [project report](DocumentoProyectoFinal.pdf) and the [companion coursework repository](https://github.com/DiegoHuesos/java-ecommerce-coursework) for the smaller Java RMI and SOAP exercises.
+A Java EE coursework project that models an online bookstore. A SOAP order endpoint coordinates three services for warehouse inventory, payments and invoices, and shipping. The three services persist their data in a shared Apache Derby database. See the [project report](DocumentoProyectoFinal.pdf) and the [companion coursework repository](https://github.com/DiegoHuesos/java-rmi-soap-labs) for the smaller Java RMI and SOAP exercises.
 
 ## Architecture
 
